@@ -1,0 +1,5 @@
+com\example\todoapp\Todo.class
+com\example\todoapp\TodoAppApplication.class
+com\example\todoapp\TodoRepository.class
+com\example\todoapp\TodoService.class
+com\example\todoapp\TodoController.class
